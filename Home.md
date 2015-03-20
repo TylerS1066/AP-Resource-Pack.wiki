@@ -7,8 +7,9 @@ v0.2: [Insert link]
 v0.3: [Insert Link]  
 v0.4: [Insert Link]  
 v0.5 (Coming Soon!)  
-
-
+  
+  Waiting for my dropbox to sync all the files...  
+  
 Patches:
 Tyler's Patch: [Insert Link]  
 Rummy's Glass Patch: [Insert Link]  
