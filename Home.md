@@ -9,6 +9,7 @@ v0.4: [v0.4 Download](https://www.dropbox.com/s/rs5iplcqa78pa78/Airship%20Pirate
 v0.5 [v0.5 Download](https://www.dropbox.com/s/ez0gzm62w5fozl0/Airship%20Pirates%20v0.5.zip?dl=1)  
   
 Patches:  
+Snowy's Sound Patch: [Snowy's Sound Patch Download](https://www.dropbox.com/s/1ayhn0l832l2nhw/Airship%20Pirates%20Sound%20Pack.zip?dl=1)  
 Tyler's Patch: [Tyler's Patch Download](https://www.dropbox.com/s/3iahw9ms2k9cm81/Tyler%27s%20Patch.zip?dl=1)  
 Rummy's Glass Patch: [Rummy's Glass Patch Patch Download](https://www.dropbox.com/s/vndth8p23952k29/Rummy%27s%20Glass%20Patch.zip?dl=1)  
 Rummy's True Clays Patch: [Rummy's True Clays Patch Download](https://www.dropbox.com/s/1qx29si87nsl6pl/Rummy%27s%20True%20Clays%20Patch.zip?dl=1)  
