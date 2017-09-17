@@ -2,7 +2,7 @@ Welcome to the AP-Resource-Pack wiki!
   
 Here are the download links for every version:  
 v0.1: [v0.1 Download](https://drive.google.com/file/d/0Bwh_Oaix-vTjNFpfck5TVmxmUmM/view)  
-v0.11: [v0.11 Download](https://docs.google.com/file/d/0Bwh_Oaix-vTjcVplTDh3RkFVY1U/view)  
+v0.1.1: [v0.1.1 Download](https://docs.google.com/file/d/0Bwh_Oaix-vTjcVplTDh3RkFVY1U/view)  
 v0.2: [v0.2 Download](https://www.dropbox.com/s/a0qnf14ck7qrrdz/Airship%20Pirates%20v0.2.zip?dl=1)  
 v0.3: [v0.3 Download](https://www.dropbox.com/s/0b4ax5fw9y7auoa/Airship%20Pirates%20v0.3.zip?dl=1)  
 v0.4: [v0.4 Download](https://www.dropbox.com/s/rs5iplcqa78pa78/Airship%20Pirates%20v0.4.zip?dl=1)  
